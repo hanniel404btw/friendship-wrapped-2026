@@ -1799,6 +1799,14 @@
             color: #121212;
             min-height: 20px;
         }
+        /* Hide all Share This Story / Download buttons (disabled per user request) */
+        #Stage .share-button,
+        #Stage .mobile-share-button,
+        #Stage .ArtistsLyrics .start-button,
+        #Stage .ArtistsFinalShareCards .cursor-inner {
+            display: none !important;
+            pointer-events: none !important;
+        }
     </style>
     <script>
         (function () {
@@ -1911,7 +1919,7 @@
                 obj.features.total_canvas_views = isZara ? "1397" : "1950";
                 obj.features.canvas_uri = "";
                 obj.features.top_merch_item_sold = {
-                    title: isZara ? "201-Message Uninterrupted Burst" : "9,098 Reels Dealt in 2026",
+                    title: isZara ? "201-Message Burst (While Hann Slept)" : "9,098 Reels Dealt in 2026",
                     image_id: pfp
                 };
                 obj.features.fan_personality_id = isZara ? "enthusiast" : "adventurer";
@@ -2008,7 +2016,7 @@
                 var ySub = document.getElementById("fw-yellow-subtext");
                 if (ySub) {
                     ySub.innerHTML = isZara
-                        ? "that's enough dedication to fix your <strong>sleep schedule</strong> 6 times over btw (still sleeping after sunrise tho)"
+                        ? "that's enough dedication to fix your <strong>sleep schedule</strong> 6 times over btw"
                         : "that's enough dedication to get <strong>6-pack</strong> btw";
                 }
                 if (window.__fwSyncSavesRuby) window.__fwSyncSavesRuby(isZara);
@@ -2275,7 +2283,7 @@
                 "w22_features_personality_adopter_acronym": "ENVC",
                 "w22_features_personality_adopter_subhead": "Exploration%{space}Newness%{space}Variety%{space}Commonality",
                 "w22_features_personality_enthusiast_prehead": "%{blank}",
-                "w22_features_personality_enthusiast_header": "ELECTRIC",
+                "w22_features_personality_enthusiast_header": "AMAZING",
                 "w22_features_personality_enthusiast_body": "67,050 messages (59.2% of the chat!), a 201-message uninterrupted burst record, 1,213 ALL-CAPS shouts, and 1,397 voice notes straight from Canada.",
                 "w22_features_personality_enthusiast_acronym": "RSCQ",
                 "w22_features_personality_enthusiast_subhead": "Rapid-Fire%{space}Sweet%{space}Chaos%{space}Queen",
@@ -3033,232 +3041,8 @@
                 host.appendChild(wrap);
             };
 
-                        // Working "Share This Story" Generator (PNG Download + Color Picker + Copy Link)
-            var SHARE_PALETTES = [
-                { name: "Wrapped Purple", bg: "#6B00BA", fg: "#F2FF48", accent: "#F46EBE" },
-                { name: "Pastel Blue", bg: "#B8E0F6", fg: "#121212", accent: "#6B00BA" },
-                { name: "Pastel Pink", bg: "#F9C6D9", fg: "#121212", accent: "#6B00BA" },
-                { name: "Pantone Aqua", bg: "#5EC2C6", fg: "#121212", accent: "#F2FF48" },
-                { name: "Lavender", bg: "#D6C2FF", fg: "#121212", accent: "#6B00BA" },
-                { name: "Midnight", bg: "#121212", fg: "#F2FF48", accent: "#12D760" }
-            ];
-            window.__fwShareCurrentStory = function (viewRef) {
-                var isZara = window.__WRAPPED_USER__ === "zara";
-                var name = isZara ? "Zara" : "Hann";
-                var viewName = (viewRef && viewRef.name) || "Friendship Wrapped";
-                var activeEl = (viewRef && viewRef.element && viewRef.element.div) || document.querySelector(".active");
-                var rawText = activeEl ? activeEl.innerText.replace(/\s+/g, " ").trim() : "";
-                var headline = rawText.length > 140 ? rawText.slice(0, 140) + "..." : (rawText || "113,268 messages · 183 unbroken days · 17,684 reels shared");
-                if (viewName.indexOf("FinalShare") !== -1) {
-                    headline = "113,268 Messages · 183 Unbroken Days · 17,684 Reels · Ghana ↔ Canada";
-                }
-                var palIdx = isZara ? 2 : 1;
-
-                var old = document.getElementById("fw-generic-modal");
-                if (old) old.remove();
-                var bd = document.createElement("div");
-                bd.id = "fw-generic-modal";
-                bd.className = "fw-modal-backdrop";
-                bd.innerHTML =
-                    '<div class="fw-modal-box" role="dialog" aria-modal="true">' +
-                        '<h3>Share This Story</h3>' +
-                        '<div class="fw-color-swatches" id="fw-share-swatches"></div>' +
-                        '<img id="fw-share-preview" class="fw-share-preview" alt="Share card preview" />' +
-                        '<div class="fw-modal-actions">' +
-                            '<button type="button" class="fw-modal-btn" id="fw-share-dl"><i class="fa-solid fa-download"></i> Download PNG</button>' +
-                            '<button type="button" class="fw-modal-btn secondary" id="fw-share-copy"><i class="fa-solid fa-link"></i> Copy Summary</button>' +
-                            '<button type="button" class="fw-modal-btn secondary" id="fw-modal-close">Close</button>' +
-                        '</div>' +
-                    '</div>';
-                document.body.appendChild(bd);
-
-                var currentDataUrl = "";
-                var isHalloweenSlide = viewName === "ArtistsPeakListeners";
-                window.__fwRenderHalloweenCardDataUrl = function () {
-                    var hc = document.createElement("canvas");
-                    hc.width = 1080;
-                    hc.height = 1080;
-                    var hctx = hc.getContext("2d");
-                    // Orange BG + subtle Wrapped circles
-                    hctx.fillStyle = "#FF6B1A";
-                    hctx.fillRect(0, 0, 1080, 1080);
-                    hctx.fillStyle = "#FF8438";
-                    hctx.beginPath(); hctx.arc(130, 130, 290, 0, Math.PI * 2); hctx.fill();
-                    hctx.fillStyle = "#E8580C";
-                    hctx.beginPath(); hctx.arc(980, 950, 270, 0, Math.PI * 2); hctx.fill();
-                    // Thick black frame
-                    hctx.strokeStyle = "#121212";
-                    hctx.lineWidth = 10;
-                    hctx.strokeRect(44, 44, 992, 992);
-                    // Top Friendship Wrapped Watermark pill
-                    hctx.fillStyle = "#121212";
-                    hctx.beginPath(); hctx.roundRect(295, 86, 490, 62, 31); hctx.fill();
-                    hctx.fillStyle = "#F2FF48";
-                    hctx.font = "900 28px Helvetica, Arial, sans-serif";
-                    hctx.textAlign = "center";
-                    hctx.fillText("FRIENDSHIP WRAPPED 2026", 540, 127);
-                    // Coded Vector Jack-o-Lantern Pumpkin (center 540, 385)
-                    hctx.fillStyle = "#1E7F3E";
-                    hctx.strokeStyle = "#121212";
-                    hctx.lineWidth = 8;
-                    hctx.beginPath(); hctx.roundRect(516, 198, 48, 72, 16); hctx.fill(); hctx.stroke();
-                    // Pumpkin lobes
-                    var lobes = [[-96, 0, 105, 138], [96, 0, 105, 138], [-48, 4, 110, 148], [48, 4, 110, 148], [0, 6, 112, 154]];
-                    lobes.forEach(function (l) {
-                        hctx.fillStyle = "#FF8C1A";
-                        hctx.beginPath(); hctx.ellipse(540 + l[0], 392 + l[1], l[2], l[3], 0, 0, Math.PI * 2); hctx.fill(); hctx.stroke();
-                    });
-                    // Glowing Yellow Jack-o-Lantern Eyes & Grin
-                    hctx.fillStyle = "#F2FF48";
-                    hctx.beginPath(); hctx.moveTo(456, 365); hctx.lineTo(506, 338); hctx.lineTo(504, 386); hctx.closePath(); hctx.fill(); hctx.stroke();
-                    hctx.beginPath(); hctx.moveTo(624, 365); hctx.lineTo(574, 338); hctx.lineTo(576, 386); hctx.closePath(); hctx.fill(); hctx.stroke();
-                    hctx.beginPath(); hctx.moveTo(540, 392); hctx.lineTo(524, 422); hctx.lineTo(556, 422); hctx.closePath(); hctx.fill(); hctx.stroke();
-                    hctx.beginPath();
-                    hctx.moveTo(448, 444); hctx.quadraticCurveTo(540, 514, 632, 444);
-                    hctx.quadraticCurveTo(540, 480, 448, 444);
-                    hctx.closePath(); hctx.fill(); hctx.stroke();
-                    // Big Stat Typography
-                    hctx.fillStyle = "#121212";
-                    hctx.font = "900 132px Helvetica, Arial, sans-serif";
-                    hctx.fillText("1,739", 540, 682);
-                    hctx.font = "900 54px Helvetica, Arial, sans-serif";
-                    hctx.fillText("MESSAGES ON HALLOWEEN", 540, 760);
-                    // Yellow date pill
-                    hctx.fillStyle = "#F2FF48";
-                    hctx.beginPath(); hctx.roundRect(245, 792, 590, 62, 31); hctx.fill(); hctx.stroke();
-                    hctx.fillStyle = "#121212";
-                    hctx.font = "900 30px Helvetica, Arial, sans-serif";
-                    hctx.fillText("OCT 31, 2026  ·  PEAK DAY", 540, 833);
-                    // Halloween story caption
-                    hctx.font = "700 26px Helvetica, Arial, sans-serif";
-                    hctx.fillText("COD with Zara's cousin, 13-hr sleep math fails & matching PFPs", 540, 902);
-                    hctx.fillText("(Zara won 1,035 to 704)", 540, 938);
-                    // Bottom watermark
-                    hctx.font = "900 25px Helvetica, Arial, sans-serif";
-                    hctx.fillText("HANN & ZARA  ·  #FRIENDSHIPWRAPPED2026", 540, 994);
-                    return hc.toDataURL("image/png");
-                };
-                function renderCard() {
-                    if (isHalloweenSlide) {
-                        currentDataUrl = window.__fwRenderHalloweenCardDataUrl();
-                        var prevH = document.getElementById("fw-share-preview");
-                        if (prevH) prevH.src = currentDataUrl;
-                        return;
-                    }
-                    var pal = SHARE_PALETTES[palIdx];
-                    var c = document.createElement("canvas");
-                    c.width = 1080;
-                    c.height = 1350;
-                    var ctx = c.getContext("2d");
-                    ctx.fillStyle = pal.bg;
-                    ctx.fillRect(0, 0, c.width, c.height);
-
-                    // Top badge
-                    ctx.fillStyle = pal.fg;
-                    ctx.font = "900 38px Helvetica, Arial, sans-serif";
-                    ctx.fillText("FRIENDSHIP WRAPPED 2026", 76, 112);
-
-                    ctx.font = "900 108px Helvetica, Arial, sans-serif";
-                    ctx.fillText(name + "'s Story", 76, 250);
-
-                    // Wrapped headline card
-                    ctx.fillStyle = pal.fg === "#121212" ? "rgba(18,18,18,0.10)" : "rgba(255,255,255,0.10)";
-                    ctx.fillRect(76, 330, 928, 520);
-                    ctx.strokeStyle = pal.fg;
-                    ctx.lineWidth = 6;
-                    ctx.strokeRect(76, 330, 928, 520);
-
-                    // Word-wrap headline
-                    ctx.fillStyle = pal.fg;
-                    ctx.font = "800 48px Helvetica, Arial, sans-serif";
-                    var words = headline.split(" ");
-                    var line = "", y = 430;
-                    for (var i = 0; i < words.length; i++) {
-                        var test = line + words[i] + " ";
-                        if (ctx.measureText(test).width > 820 && line) {
-                            ctx.fillText(line.trim(), 120, y);
-                            line = words[i] + " ";
-                            y += 66;
-                            if (y > 790) break;
-                        } else {
-                            line = test;
-                        }
-                    }
-                    if (line && y <= 810) ctx.fillText(line.trim(), 120, y);
-
-                    // Footer stats
-                    ctx.font = "700 34px Helvetica, Arial, sans-serif";
-                    ctx.fillText("113,268 msgs  ·  183-day streak  ·  17,684 reels", 76, 1020);
-                    ctx.fillText("Ghana ↔ Canada  ·  #FriendshipWrapped2026", 76, 1080);
-
-                    var pfpImg = new Image();
-                    pfpImg.crossOrigin = "anonymous";
-                    pfpImg.onload = function () {
-                        ctx.save();
-                        ctx.beginPath();
-                        ctx.arc(920, 1180, 74, 0, Math.PI * 2);
-                        ctx.closePath();
-                        ctx.clip();
-                        ctx.drawImage(pfpImg, 846, 1106, 148, 148);
-                        ctx.restore();
-                        ctx.strokeStyle = pal.fg;
-                        ctx.lineWidth = 8;
-                        ctx.beginPath();
-                        ctx.arc(920, 1180, 74, 0, Math.PI * 2);
-                        ctx.stroke();
-                        currentDataUrl = c.toDataURL("image/png");
-                        var prev = document.getElementById("fw-share-preview");
-                        if (prev) prev.src = currentDataUrl;
-                    };
-                    pfpImg.onerror = function () {
-                        currentDataUrl = c.toDataURL("image/png");
-                        var prev = document.getElementById("fw-share-preview");
-                        if (prev) prev.src = currentDataUrl;
-                    };
-                    pfpImg.src = isZara ? "assets/images/zara-pfp-hd.png" : "assets/images/hann-pfp-hd.png";
-                }
-
-                var swWrap = bd.querySelector("#fw-share-swatches");
-                SHARE_PALETTES.forEach(function (p, i) {
-                    var b = document.createElement("button");
-                    b.type = "button";
-                    b.className = "fw-swatch";
-                    b.title = p.name;
-                    b.style.background = p.bg;
-                    b.addEventListener("click", function () { palIdx = i; renderCard(); });
-                    swWrap.appendChild(b);
-                });
-                renderCard();
-
-                bd.querySelector("#fw-share-dl").addEventListener("click", function () {
-                    if (!currentDataUrl) return;
-                    var a = document.createElement("a");
-                    a.href = currentDataUrl;
-                    a.download = "friendship-wrapped-2026-" + name.toLowerCase() + ".png";
-                    document.body.appendChild(a);
-                    a.click();
-                    a.remove();
-                });
-                bd.querySelector("#fw-share-copy").addEventListener("click", function () {
-                    var btn = this;
-                    var txt = name + "'s Friendship Wrapped 2026: " + headline + " #FriendshipWrapped2026";
-                    if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(txt).then(function () { btn.textContent = "Copied!"; });
-                    }
-                });
-                bd.addEventListener("click", function (e) {
-                    if (e.target === bd || e.target.id === "fw-modal-close") bd.remove();
-                });
-            };
-            window.__fwReelsSubtextHtml = function () {
-                return "at 30 seconds a reel, that's 147 hours of footage, enough to watch <strong>73 full-length movies</strong> back-to-back btw";
-            };
-            window.__fwSyncReelsSlide = function (isZara) {
-                var whoEl = document.getElementById("fw-reels-who");
-                if (whoEl) whoEl.innerHTML = window.__fwReelsWhoHtml(isZara);
-                var subEl = document.getElementById("fw-reels-subtext");
-                if (subEl) subEl.innerHTML = window.__fwReelsSubtextHtml(isZara);
-            };
+                        // Share/Download disabled per user request
+            window.__fwShareCurrentStory = function () {};
 
             // Hero Section: Tap on BG to cycle Color Pack (BG + Texts/Logo/Button/Footer + 3D Globe!)
             var HERO_COLOR_PACKS = [
