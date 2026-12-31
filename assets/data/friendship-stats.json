@@ -1,0 +1,390 @@
+{
+  "scope": "2026",
+  "totalMessages": 113268,
+  "allTimeMessages": 113268,
+  "activeDays": 183,
+  "longestStreakDays": 183,
+  "peakDay": {
+    "date": "2026-10-31",
+    "count": 1739
+  },
+  "peakMonth": {
+    "month": "October",
+    "count": 32093
+  },
+  "peakHourUTC": {
+    "hour": 20,
+    "count": 9900
+  },
+  "totalCalls": 4,
+  "totalCallMinutes": 48.9,
+  "users": {
+    "han": {
+      "id": "han",
+      "displayName": "Hann",
+      "partnerName": "Zara",
+      "country": "Ghana",
+      "messagesSent": 46218,
+      "partnerMessagesSent": 67050,
+      "messageSharePct": 40.8,
+      "wordsSent": 183431,
+      "photosSent": 1124,
+      "videosSent": 24,
+      "voiceNotesSent": 919,
+      "reelsShared": 9098,
+      "reactionsGiven": 8922,
+      "lateNightMessages": 4442,
+      "goodMornings": 56,
+      "goodNights": 192,
+      "peakHourUTC": 20,
+      "topEmojis": [
+        {
+          "emoji": "😭",
+          "count": 16012
+        },
+        {
+          "emoji": "💙",
+          "count": 4876
+        },
+        {
+          "emoji": "🩵",
+          "count": 3513
+        },
+        {
+          "emoji": "🥀",
+          "count": 2074
+        },
+        {
+          "emoji": "👌",
+          "count": 1327
+        }
+      ],
+      "topWords": [
+        {
+          "word": "love",
+          "count": 1488
+        },
+        {
+          "word": "don't",
+          "count": 1091
+        },
+        {
+          "word": "much",
+          "count": 860
+        },
+        {
+          "word": "now",
+          "count": 841
+        },
+        {
+          "word": "omds",
+          "count": 831
+        },
+        {
+          "word": "gonna",
+          "count": 774
+        },
+        {
+          "word": "lowk",
+          "count": 761
+        },
+        {
+          "word": "feel",
+          "count": 626
+        }
+      ],
+      "charsSent": 922608,
+      "maxBurst": 134,
+      "capsShouts": 205,
+      "laughMessages": 8062,
+      "questionsAsked": 1536,
+      "topReelCreators": [
+        [
+          "michael_lurz_xr",
+          120
+        ],
+        [
+          "muntasermari",
+          102
+        ],
+        [
+          "AnnoyingOrangeGifs",
+          102
+        ],
+        [
+          "Jatiyo_Countryball",
+          71
+        ],
+        [
+          "sentakooo",
+          69
+        ],
+        [
+          "Plex",
+          61
+        ],
+        [
+          "slimedstone",
+          50
+        ],
+        [
+          "leader._.0.2_",
+          40
+        ]
+      ],
+      "personality": {
+        "title": "The Reel Dealer & Midnight Philosopher",
+        "tagline": "Drops 9,098 reels, writes full paragraphs, and cries laughing 16,000+ times."
+      }
+    },
+    "zara": {
+      "id": "zara",
+      "displayName": "Zara",
+      "partnerName": "Hann",
+      "country": "Canada",
+      "messagesSent": 67050,
+      "partnerMessagesSent": 46218,
+      "messageSharePct": 59.2,
+      "wordsSent": 160385,
+      "photosSent": 1738,
+      "videosSent": 76,
+      "voiceNotesSent": 1397,
+      "reelsShared": 8586,
+      "reactionsGiven": 8366,
+      "lateNightMessages": 10145,
+      "goodMornings": 81,
+      "goodNights": 484,
+      "peakHourUTC": 20,
+      "topEmojis": [
+        {
+          "emoji": "😭",
+          "count": 10166
+        },
+        {
+          "emoji": "💙",
+          "count": 2374
+        },
+        {
+          "emoji": "💛",
+          "count": 833
+        },
+        {
+          "emoji": "❤",
+          "count": 828
+        },
+        {
+          "emoji": "🩷",
+          "count": 822
+        }
+      ],
+      "topWords": [
+        {
+          "word": "love",
+          "count": 1818
+        },
+        {
+          "word": "much",
+          "count": 973
+        },
+        {
+          "word": "omds",
+          "count": 949
+        },
+        {
+          "word": "feel",
+          "count": 910
+        },
+        {
+          "word": "good",
+          "count": 874
+        },
+        {
+          "word": "wanna",
+          "count": 614
+        },
+        {
+          "word": "lowk",
+          "count": 576
+        },
+        {
+          "word": "sleep",
+          "count": 572
+        }
+      ],
+      "charsSent": 745465,
+      "maxBurst": 201,
+      "capsShouts": 1213,
+      "laughMessages": 3269,
+      "questionsAsked": 1134,
+      "topReelCreators": [
+        [
+          "jayseepooo",
+          91
+        ],
+        [
+          "cookwithhenry",
+          58
+        ],
+        [
+          "xolumie",
+          32
+        ],
+        [
+          "sarangyyyyyy",
+          31
+        ],
+        [
+          "blurryface.files",
+          24
+        ],
+        [
+          "jessefunstuff",
+          22
+        ],
+        [
+          "creator___",
+          19
+        ],
+        [
+          "doaba_scene_",
+          19
+        ]
+      ],
+      "personality": {
+        "title": "The Rapid-Fire Chaos Queen",
+        "tagline": "67,050 messages, 201-message bursts, 1,213 ALL-CAPS moments, and 1,397 voice notes."
+      }
+    }
+  },
+  "firstDate": "2026-06-30",
+  "lastDate": "2026-12-29",
+  "monthly": {
+    "2026-06 (June)": 17,
+    "2026-07 (July)": 3589,
+    "2026-08 (August)": 6837,
+    "2026-09 (September)": 22832,
+    "2026-10 (October)": 32093,
+    "2026-11 (November)": 24914,
+    "2026-12 (December)": 22986
+  },
+  "totalReelsShared": 17684,
+  "topReelTopics": [
+    [
+      "love",
+      946
+    ],
+    [
+      "relatable",
+      918
+    ],
+    [
+      "has",
+      882
+    ],
+    [
+      "world",
+      718
+    ],
+    [
+      "day",
+      654
+    ],
+    [
+      "most",
+      652
+    ],
+    [
+      "time",
+      651
+    ],
+    [
+      "anime",
+      647
+    ],
+    [
+      "life",
+      645
+    ],
+    [
+      "new",
+      638
+    ]
+  ],
+  "memes": {
+    "I want a hamburger / hamburger": {
+      "han": 3,
+      "zara": 25,
+      "total": 28
+    },
+    "Le face / La piece / Son": {
+      "han": 113,
+      "zara": 73,
+      "total": 186
+    },
+    "Kit / KitKat / Kit Kit": {
+      "han": 10,
+      "zara": 27,
+      "total": 37
+    },
+    "Strawberry / Crunches": {
+      "han": 46,
+      "zara": 30,
+      "total": 76
+    },
+    "404": {
+      "han": 8,
+      "zara": 5,
+      "total": 13
+    },
+    "Ghana": {
+      "han": 12,
+      "zara": 3,
+      "total": 15
+    },
+    "Canada": {
+      "han": 57,
+      "zara": 168,
+      "total": 225
+    },
+    "Best friend / Bestie / BFF": {
+      "han": 227,
+      "zara": 154,
+      "total": 381
+    },
+    "Twin / Twinnem": {
+      "han": 388,
+      "zara": 276,
+      "total": 664
+    },
+    "Bro / Bruh": {
+      "han": 488,
+      "zara": 303,
+      "total": 791
+    },
+    "Fr / For real": {
+      "han": 231,
+      "zara": 242,
+      "total": 473
+    },
+    "LMAO / LMFAO / LOL": {
+      "han": 1047,
+      "zara": 285,
+      "total": 1332
+    },
+    "Wait / Hold on": {
+      "han": 422,
+      "zara": 373,
+      "total": 795
+    },
+    "Sleep / Tired / Nap": {
+      "han": 927,
+      "zara": 958,
+      "total": 1885
+    },
+    "Eat / Food / Hungry": {
+      "han": 297,
+      "zara": 424,
+      "total": 721
+    }
+  }
+}

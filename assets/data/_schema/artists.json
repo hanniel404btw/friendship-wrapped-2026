@@ -1,0 +1,155 @@
+{
+    "_mock": true,
+    "_optional": [
+        "artist.japanese_name",
+        "new_and_old",
+        "features.fan_personality_id",
+        "features.most_shared_lyrics",
+        "features.canvas_uri",
+        "features.top_merch_item_sold",
+        "features.collaborators",
+        "features.editorial_playlist",
+        "listening_behavior.shares",
+        "killing_it.top_chart",
+        "killing_it.last_year"
+    ],
+    "artist": {
+        "id": "hann-404-2026",
+        "external_id": "hann-404-2026",
+        "image": "assets/images/hann-pfp.jpg",
+        "name": "Hann",
+        "japanese_name": "Hann"
+    },
+    "big_wins": {
+        "total_listeners": "183",
+        "total_number_of_streams": "113268",
+        "total_listening_time_in_seconds": "15811200",
+        "total_saves": "46218",
+        "top_track": {
+            "name": "sonion 😭",
+            "image": "assets/images/zara-pfp-hd.png",
+            "total_streams": "170"
+        }
+    },
+    "listening_behavior": {
+        "total_countries": 2,
+        "top_countries_code": [
+            "GH",
+            "CA"
+        ],
+        "peak_number_of_listeners": {
+            "listeners": "1739",
+            "start_time": "2026-10-31T00:00:00Z",
+            "end_time": "2026-10-31T23:59:00Z"
+        },
+        "shares": [
+            {
+                "key": "instagram",
+                "value": "4952"
+            },
+            {
+                "key": "whatsapp",
+                "value": "3890"
+            },
+            {
+                "key": "twitter",
+                "value": "3537"
+            },
+            {
+                "key": "snapchat",
+                "value": "2829"
+            },
+            {
+                "key": "text",
+                "value": "2476"
+            }
+        ]
+    },
+    "new_and_old": {
+        "loyal_fans_percentage": 100,
+        "comeback_track": {
+            "name": "Touch Grass Theme",
+            "image": "assets/images/zara-pfp.jpg",
+            "total_streams": "113268",
+            "release_date": "2026-06-30T00:00:00Z"
+        },
+        "listeners_for_old_tracks": "113268",
+        "playlist_adds_of_old_tracks": "183",
+        "hide_catalog": false
+    },
+    "features": {
+        "total_canvas_views": "919",
+        "canvas_uri": "",
+        "top_merch_item_sold": {
+            "title": "9,098 Reels Dealt in 2026",
+            "image_id": "assets/images/hann-pfp.jpg"
+        },
+        "fan_personality_id": "adventurer",
+        "most_shared_lyrics": {
+            "lyric": "You see I'm in Ghana.\nWe don't have accents 😭",
+            "track": {
+                "name": "Hann · Ghana",
+                "image": "assets/images/hann-pfp.jpg",
+                "id": "quote-hann"
+            }
+        },
+        "collaborators": [
+            {
+                "name": "@michael_lurz_xr (120)"
+            },
+            {
+                "name": "@muntasermari (102)"
+            },
+            {
+                "name": "@AnnoyingOrangeGifs (102)"
+            },
+            {
+                "name": "@Jatiyo_Countryball (71)"
+            },
+            {
+                "name": "@sentakooo (69)"
+            }
+        ],
+        "playlist_adds": "1124",
+        "editorial_playlist": {
+            "playlist": {
+                "name": "October Peak (32,093 Messages)",
+                "image": "assets/images/hann-pfp.jpg",
+                "date_added": "2026-10-31T00:00:00Z"
+            },
+            "track": {
+                "name": "1,739 Messages on Halloween",
+                "image": "assets/images/zara-pfp.jpg",
+                "id": "oct31"
+            }
+        }
+    },
+    "killing_it": {
+        "this_year": {
+            "listeners": "155",
+            "streams": "115",
+            "saves": "113",
+            "playlist_adds": "109",
+            "followers": "108"
+        },
+        "last_year": {
+            "listeners": "100",
+            "streams": "100",
+            "saves": "100",
+            "playlist_adds": "100",
+            "followers": "100"
+        },
+        "number_of_charts_songs_are_in": 7,
+        "top_chart": {
+            "peak_chart_position": 1,
+            "chart_name": "artist_charts_6",
+            "peak_date": "2026-10-31T00:00:00Z",
+            "duration_on_chart_in_days": "183"
+        },
+        "top_artist_for_listener": {
+            "top10": "1",
+            "top5": "1",
+            "top1": "1"
+        }
+    }
+}

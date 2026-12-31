@@ -1,0 +1,143 @@
+{
+	"_optional": [
+		"show_cover_art",
+		"minutes_created_story",
+		"top_episode_story",
+		"peak_listeners_story",
+		"shares_story",
+		"followers_story",
+		"fan_behavior_story",
+		"discovery_story",
+		"video_story",
+		"interactivity_story",
+		"rating_story",
+		"charts_streak_story",
+		"top_fans_story",
+		"catalog_story",
+		"share_card"
+	],
+	"id": "1VXcH8QHkjRcTCEd88U3ti",
+	"external_id": "deadbeef123456",
+	"show_name": "My Cool Podcast",
+	"show_cover_art": "https://i.scdn.co/image/96b8b3d5b7c1a5ae952c7489406602539ce651c8",
+	"minutes_created_story": {
+		"published_minutes": 339,
+		"published_minutes_comparison": 0.26,
+		"show_category": "podcast_charts_16"
+	},
+	"top_episode_story": {
+		"answer_choices": [
+			{
+				"episode_id": "47NC4Xrz2mnud5W0dyBfca",
+				"title": "Kevin Bacon",
+				"publish_date": "2022-10-04T02:31:40Z",
+				"is_correct": true
+			},
+			{
+				"episode_id": "11N8PR5kRoNFVLD0tx63OF",
+				"title": "Amy Schumer",
+				"publish_date": "2022-10-04T02:31:40Z",
+				"is_correct": false
+			},
+			{
+				"episode_id": "5Qd958aQHnqdIJu7NDCFb3",
+				"title": "Harry Styles",
+				"publish_date": "2022-02-11T11:12:38Z",
+				"is_correct": false
+			}
+		],
+		"comparison": 0.14
+	},
+	"top_countries_story": ["US", "GB", "AU", "MX", "ID"],
+	"peak_listeners_story": {
+		"week_start": 1663785954,
+		"week_end": 1664304354,
+		"comparison": 1.25
+	},
+	"shares_story": {
+		"show_share_rank": 0.01,
+		"destinations": [
+			{
+				"key": "whatsapp",
+				"value": 0.68
+			},
+			{
+				"key": "direct_share",
+				"value": 0.16
+			},
+			{
+				"key": "text",
+				"value": 0.03
+			},
+			{
+				"key": "instagram",
+				"value": 0.02
+			}
+		]
+	},
+	"followers_story": {
+		"percent_followers": 0.57,
+		"followers_rank": 0.25
+	},
+	"fan_behavior_story": "adventurer",
+	"discovery_story": {
+		"discovery_listeners_percent": 0.9,
+		"discovery_listeners_episode": "Hello, My episode",
+		"discovery_listeners_episode_percent": 0.15
+	},
+	"video_story": {
+		"video_episodes_published": 5,
+		"video_creator_rank": 0.1
+	},
+	"interactivity_story": {
+		"types_published": 2,
+		"polls_published": 3,
+		"questions_published": 7,
+		"interactivity_responses_received": 491
+	},
+	"rating_story": {
+		"average_rating": 4.6
+	},
+	"yoy_gains_story": [
+		{
+			"key": "followers",
+			"value": 0.1
+		},
+		{
+			"key": "minutes",
+			"value": 0.1
+		},
+		{
+			"key": "streams",
+			"value": 0.09
+		},
+		{
+			"key": "users",
+			"value": 0.01
+		}
+	],
+	"charts_streak_story": {
+		"peak_position": 39,
+		"num_charts": 1,
+		"chart_category": "podcast_charts_4",
+		"chart_streak_days": 18
+	},
+	"top_fans_story": {
+		"top_1_podcast_num": 4122,
+		"top_5_podcast_num": 10432,
+		"top_10_podcast_num": 215673
+	},
+	"catalog_story": {
+		"returning_listeners_percent": 0.38,
+		"more_than_half_new_content_listeners_percent": 0.25,
+		"more_than_fifty_new_content_listeners_percent": 0.1,
+		"published_episodes": 50
+	},
+	"share_card": {
+		"published_episodes": 12,
+    	"published_minutes": 503,
+		"total_countries": 15,
+		"gain_key": "HOURS",
+		"gain_value": 0.09
+	}
+}
